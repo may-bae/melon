@@ -1,0 +1,5 @@
+프로젝트를 초기화해줘. 다음 조건으로:
+- Vite 6 + React 19 + TypeScript 5
+- Tailwind CSS v4
+- Storybook 8 + @storybook/addon-designs + autodocs
+이미 있는 파일(CLAUDE.md, .claude/, scripts/, docs/,src/tokens/)은 건드리지 마.

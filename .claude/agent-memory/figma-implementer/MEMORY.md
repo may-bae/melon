@@ -1,0 +1,3 @@
+- [프로젝트 테스트 환경](project_testing_setup.md) — @testing-library/react 없음, Vitest 순수 유닛 + Storybook play function 조합
+- [프로젝트 자동 포매터 동작](project_formatter.md) — Write 후 PostToolUse 훅이 포매터 실행, Edit 전 Read 필수
+- [구현된 UI 컴포넌트 현황](project_components.md) — Button, Slider, Icon(sm/lg, 40종 SVG) 구현 완료

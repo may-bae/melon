@@ -1,0 +1,125 @@
+/* ═══════════════════════════════════════════════════
+   Spacing
+   Figma: Spacing/
+═══════════════════════════════════════════════════ */
+:root {
+  --spacing-xxs: 4px; /* Spacing/spacing-xxs */
+  --spacing-xs: 8px; /* Spacing/spacing-xs  */
+  --spacing-sm: 12px; /* Spacing/spacing-sm  */
+  --spacing-md: 16px; /* Spacing/spacing-md  */
+  --spacing-lg: 20px; /* Spacing/spacing-lg  */
+  --spacing-xl: 24px; /* Spacing/spacing-xl  */
+  --spacing-2xl: 32px; /* Spacing/spacing-2xl */
+  --spacing-3xl: 40px; /* Spacing/spacing-3xl */
+}
+
+/* ═══════════════════════════════════════════════════
+   Border Radius
+   Figma: Radius/
+═══════════════════════════════════════════════════ */
+:root {
+  --radius-none: 0px; /* Radius/radius-none */
+  --radius-xxs: 2px; /* Radius/radius-xxs  */
+  --radius-xs: 4px; /* Radius/radius-xs   */
+  --radius-sm: 8px; /* Radius/radius-sm   */
+  --radius-lg: 16px; /* Radius/radius-lg   */
+}
+
+/* ═══════════════════════════════════════════════════
+   Shadow
+   Figma: Shadow/
+═══════════════════════════════════════════════════ */
+:root {
+  --shadow-small: 0 2px 4px rgba(0, 0, 0, 0.05); /* Shadow/shadow-small  */
+  --shadow-medium: 0 4px 12px rgba(0, 0, 0, 0.08); /* Shadow/shadow-medium */
+  --shadow-large: 0 8px 24px rgba(0, 0, 0, 0.12); /* Shadow/shadow-large  */
+}
+
+/* ═══════════════════════════════════════════════════
+   Typography — Primitives
+   Figma: font family/ font size/ font weight/ line height/
+═══════════════════════════════════════════════════ */
+:root {
+  --font-family:
+    "Pretendard", -apple-system, sans-serif; /* font family/Font 1 */
+
+  /* font size */
+  --font-size-10: 10px;
+  --font-size-12: 12px;
+  --font-size-13: 13px;
+  --font-size-15: 15px;
+  --font-size-17: 17px;
+
+  /* font weight */
+  --font-weight-regular: 400; /* font weight/400 */
+  --font-weight-semibold: 600; /* font weight/600 */
+  --font-weight-bold: 700; /* font weight/700 */
+
+  /* line height */
+  --line-height-13: 13px;
+  --line-height-14: 14px;
+  --line-height-16: 16px;
+  --line-height-18: 18px;
+  --line-height-20: 20px;
+  --line-height-28: 28px;
+  --line-height-58: 58px;
+}
+
+/* ═══════════════════════════════════════════════════
+   Typography — Named Styles (Text Font)
+   Figma Typography Guide: Typeface=Pretendard
+═══════════════════════════════════════════════════ */
+:root {
+  /* Heading */
+  --text-h1-size: var(--font-size-17);
+  --text-h1-weight: var(--font-weight-bold);
+  --text-h1-line-height: var(--line-height-28);
+
+  --text-h2-size: var(--font-size-15);
+  --text-h2-weight: var(--font-weight-bold);
+  --text-h2-line-height: var(--line-height-18);
+
+  /* Subtitle */
+  --text-s1-size: var(--font-size-15);
+  --text-s1-weight: var(--font-weight-semibold);
+  --text-s1-line-height: var(--line-height-20);
+
+  /* Body */
+  --text-b1-size: var(--font-size-13);
+  --text-b1-weight: var(--font-weight-bold);
+  --text-b1-line-height: var(--line-height-20);
+
+  --text-b2-size: var(--font-size-13);
+  --text-b2-weight: var(--font-weight-regular);
+  --text-b2-line-height: var(--line-height-16);
+
+  --text-b3-size: var(--font-size-12);
+  --text-b3-weight: var(--font-weight-bold);
+  --text-b3-line-height: var(--line-height-16);
+
+  --text-b4-size: var(--font-size-12);
+  --text-b4-weight: var(--font-weight-regular);
+  --text-b4-line-height: var(--line-height-16);
+
+  /* Caption */
+  --text-c1-size: var(--font-size-10);
+  --text-c1-weight: var(--font-weight-regular);
+  --text-c1-line-height: var(--line-height-18);
+
+  --text-c2-size: var(--font-size-10);
+  --text-c2-weight: var(--font-weight-semibold);
+  --text-c2-line-height: var(--line-height-13);
+
+  --text-c3-size: var(--font-size-10);
+  --text-c3-weight: var(--font-weight-regular);
+  --text-c3-line-height: var(--line-height-13);
+
+  /* Button */
+  --text-btn-medium-size: 14px;
+  --text-btn-medium-weight: var(--font-weight-regular);
+
+  --text-btn-small-size: var(--font-size-10);
+  --text-btn-small-weight: var(--font-weight-regular);
+  --text-btn-small-line-height: var(--line-height-18);
+  --text-btn-small-letter-spacing: -0.5px;
+}
